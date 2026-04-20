@@ -1,0 +1,2 @@
+com.kqds.framework.redis.config.KqdsRedisAutoConfiguration
+com.kqds.framework.redis.config.KqdsCacheAutoConfiguration

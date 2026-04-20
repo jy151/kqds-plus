@@ -1,0 +1,2 @@
+com.kqds.framework.datapermission.config.KqdsDataPermissionAutoConfiguration
+com.kqds.framework.datapermission.config.KqdsDeptDataPermissionAutoConfiguration

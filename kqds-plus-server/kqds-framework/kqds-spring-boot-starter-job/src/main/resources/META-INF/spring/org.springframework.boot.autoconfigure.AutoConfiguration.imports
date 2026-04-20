@@ -1,0 +1,2 @@
+com.kqds.framework.quartz.config.KqdsQuartzAutoConfiguration
+com.kqds.framework.quartz.config.KqdsAsyncAutoConfiguration

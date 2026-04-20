@@ -1,0 +1,3 @@
+com.kqds.framework.mq.redis.config.KqdsRedisMQProducerAutoConfiguration
+com.kqds.framework.mq.redis.config.KqdsRedisMQConsumerAutoConfiguration
+com.kqds.framework.mq.rabbitmq.config.KqdsRabbitMQAutoConfiguration

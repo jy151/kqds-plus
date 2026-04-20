@@ -1,0 +1,7 @@
+com.kqds.framework.apilog.config.KqdsApiLogAutoConfiguration
+com.kqds.framework.jackson.config.KqdsJacksonAutoConfiguration
+com.kqds.framework.swagger.config.KqdsSwaggerAutoConfiguration
+com.kqds.framework.web.config.KqdsWebAutoConfiguration
+com.kqds.framework.xss.config.KqdsXssAutoConfiguration
+com.kqds.framework.banner.config.KqdsBannerAutoConfiguration
+com.kqds.framework.encrypt.config.KqdsApiEncryptAutoConfiguration
